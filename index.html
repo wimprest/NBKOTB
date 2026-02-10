@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New Bluez Kidz on the Block</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #0a0a0f;
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    gap: 48px;
+  }
+
+  /* ===== LOGO ===== */
+  .logo {
+    position: relative;
+    width: 700px;
+    max-width: 95vw;
+    aspect-ratio: 7/5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background:
+      radial-gradient(ellipse at 50% 40%, rgba(180,140,60,0.06) 0%, transparent 60%),
+      #0a0a0f;
+    border: 1px solid rgba(180,140,60,0.15);
+    overflow: hidden;
+  }
+
+  .corner {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    border-color: rgba(180,140,60,0.35);
+    border-style: solid;
+    z-index: 1;
+  }
+  .corner-tl { top: 16px; left: 16px; border-width: 2px 0 0 2px; }
+  .corner-tr { top: 16px; right: 16px; border-width: 2px 2px 0 0; }
+  .corner-bl { bottom: 16px; left: 16px; border-width: 0 0 2px 2px; }
+  .corner-br { bottom: 16px; right: 16px; border-width: 0 2px 2px 0; }
+
+  .inner-line {
+    position: absolute;
+    z-index: 1;
+  }
+  .line-top { top: 24px; left: 80px; right: 80px; height: 1px; background: linear-gradient(90deg, transparent, rgba(180,140,60,0.2), transparent); }
+  .line-bottom { bottom: 24px; left: 80px; right: 80px; height: 1px; background: linear-gradient(90deg, transparent, rgba(180,140,60,0.2), transparent); }
+
+  .logo-new {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 24px;
+    letter-spacing: 16px;
+    color: rgba(180,140,60,0.7);
+    text-transform: uppercase;
+    z-index: 2;
+    transform: translateY(8px);
+  }
+
+  .logo-bluez {
+    font-family: 'Playfair Display', serif;
+    font-weight: 900;
+    font-size: 110px;
+    line-height: 0.9;
+    letter-spacing: 6px;
+    z-index: 3;
+    color: #c8a84e;
+    text-shadow:
+      0 0 40px rgba(200,168,78,0.3),
+      0 0 80px rgba(200,168,78,0.1),
+      2px 2px 0 rgba(0,0,0,0.8);
+    position: relative;
+  }
+
+  .logo-bluez::after {
+    content: '';
+    position: absolute;
+    bottom: 4px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 70%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, rgba(200,168,78,0.5), transparent);
+  }
+
+  .kidz-row {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    z-index: 2;
+    margin-top: 2px;
+  }
+
+  .diamond {
+    width: 6px;
+    height: 6px;
+    background: rgba(180,140,60,0.5);
+    transform: rotate(45deg);
+    flex-shrink: 0;
+  }
+
+  .logo-kidz {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 48px;
+    letter-spacing: 18px;
+    color: #ddd;
+    text-transform: uppercase;
+  }
+
+  .logo-ontheblock {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 16px;
+    letter-spacing: 6px;
+    color: rgba(200,168,78,0.5);
+    text-transform: lowercase;
+    margin-top: 8px;
+    z-index: 2;
+  }
+
+  .noise {
+    position: absolute;
+    inset: 0;
+    opacity: 0.03;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    background-size: 128px;
+    z-index: 0;
+    pointer-events: none;
+  }
+
+  /* ===== COMING SOON ===== */
+  .coming-soon {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 28px;
+    letter-spacing: 12px;
+    color: rgba(180,140,60,0.45);
+    text-transform: uppercase;
+  }
+</style>
+</head>
+<body>
+
+<div class="logo">
+  <div class="noise"></div>
+  <div class="corner corner-tl"></div>
+  <div class="corner corner-tr"></div>
+  <div class="corner corner-bl"></div>
+  <div class="corner corner-br"></div>
+  <div class="inner-line line-top"></div>
+  <div class="inner-line line-bottom"></div>
+
+  <div class="logo-new">New</div>
+  <div class="logo-bluez">BLUEZ</div>
+  <div class="kidz-row">
+    <div class="diamond"></div>
+    <div class="logo-kidz">KIDZ</div>
+    <div class="diamond"></div>
+  </div>
+  <div class="logo-ontheblock">on the block</div>
+</div>
+
+<div class="coming-soon">Coming Soon</div>
+
+</body>
+</html>
